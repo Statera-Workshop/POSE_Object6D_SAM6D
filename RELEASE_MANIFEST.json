@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "p6_sam6d_model.pth",
+      "run": "p6_sam6d",
+      "sha256": "18a8cc3a77d1b3c631f767b954e2608b5a0c4370b5ddd0edf56bf7278ef1e25d",
+      "mb": 6.7
+    }
+  ]
+}
