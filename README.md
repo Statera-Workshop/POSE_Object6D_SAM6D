@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| SAM-6D | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 1.000 | 3 / 3 |
+| SAM-6D | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 1.000 | 5 / 5 |
 
 ## Method
 
@@ -29,8 +29,10 @@ Value: share of images with ADD below 10 % of the object diameter.
 | 777 | `p6_sam6d` | 1.000 | 0.001 | 0.201 | 9.992 -> 2.255 | pass |
 | 778 | `p6_sam6d_s778` | 1.000 | 0.001 | 0.201 | 9.926 -> 2.165 | pass |
 | 779 | `p6_sam6d_s779` | 1.000 | 0.002 | 0.202 | 10.036 -> 2.112 | pass |
+| 780 | `p6_sam6d_s780` | 1.000 | 0.002 | 0.202 | 9.978 -> 2.182 | pass |
+| 781 | `p6_sam6d_s781` | 1.000 | 0.001 | 0.201 | 9.950 -> 2.150 | pass |
 
-All 3 finished seeds: mean 1.000, range 1.000 - 1.000 (failed runs included).
+All 5 finished seeds: mean 1.000, range 1.000 - 1.000 (failed runs included).
 
 ![training loss](curve.png)
 

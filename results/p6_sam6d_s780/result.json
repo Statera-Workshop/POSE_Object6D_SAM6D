@@ -1,0 +1,36 @@
+{
+  "model": "p6_sam6d_s780",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "ADD_0.1d",
+  "value": 1.0,
+  "baseline": 0.001953125,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.202
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 12:57:26",
+  "extra": {
+    "params": 1645996,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 780,
+    "bs": 16,
+    "test_images": 1024,
+    "steps": 14203,
+    "simple_reference": 0.001953125,
+    "median_add": 0.005470904055982828,
+    "median_rotation_error_deg": 0.7299401164054871,
+    "train_min": 40.1,
+    "right_proposal": 1.0,
+    "peak_vram_gb": 2.33,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 9.977755033130377,
+  "last10_loss": 2.181874321128281,
+  "steps": 14203,
+  "gpu_h": 0.669,
+  "end": "2027-01-02 13:37:33"
+}
